@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Pokémon Journey</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #0d1117;
+  color: white;
+  margin: 0;
+  padding: 10px;
+}
+
+h2 {
+  text-align: center;
+  border-bottom: 2px solid #333;
+  padding-bottom: 5px;
+}
+
+.section {
+  margin: 20px 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.card {
+  background: #161b22;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 500px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<h2>🔥 Current Team</h2>
+<div class="section grid">
+  <div class="card">
+    <img src="images/pikachu.gif">
+    <p>Pikachu</p>
+  </div>
+</div>
+
+<h2>🎒 Caught Pokémon</h2>
+<div class="section grid">
+  <div class="card">
+    <img src="images/bulbasaur.png">
+    <p>Bulbasaur</p>
+  </div>
+</div>
+
+<h2>🏅 Badges</h2>
+<div class="section grid">
+  <div class="card">
+    <img src="images/boulder.png">
+    <p>Boulder Badge</p>
+  </div>
+</div>
+
+</body>
+</html>
